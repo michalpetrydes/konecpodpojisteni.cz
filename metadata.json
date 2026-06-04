@@ -1,0 +1,6 @@
+{
+  "name": "Konec Podpojištění",
+  "description": "Informační web o problematice podpojištění a jak se mu bránit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
